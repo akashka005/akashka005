@@ -360,11 +360,11 @@ A full campus food-ordering monorepo: a WhatsApp bot that parses natural-languag
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
 ║  🏛  Lovely Professional University              Punjab, India       ║
-║      B.Tech | CSE — AI/ML Specialisation                            ║
-║      CGPA: 6.9                               Aug 2023 – May 2027    ║
+║      B.Tech | CSE — AI/ML Specialisation                             ║
+║                                               Aug 2023 – May 2027    ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  🏫  Excel Central School                      Tamil Nadu, India     ║
-║      ISC Class XII: 81%  |  ICSE Class X: 96%                       ║
+║  🏫  Excel Central School                     Tamil Nadu, India     ║
+║                                                                      ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
